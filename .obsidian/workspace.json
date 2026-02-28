@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "README.md",
+                "file": "docs/knowledge/roadmap.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "README"
+              "title": "roadmap"
             }
           }
         ]
@@ -94,7 +94,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "README.md",
+                "file": "docs/knowledge/roadmap.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -104,7 +104,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "README 的反向链接列表"
+              "title": "roadmap 的反向链接列表"
             }
           },
           {
@@ -113,12 +113,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "README.md",
+                "file": "docs/knowledge/roadmap.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "README 的出链列表"
+              "title": "roadmap 的出链列表"
             }
           },
           {
@@ -156,13 +156,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "README.md",
+                "file": "docs/knowledge/roadmap.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "README 的大纲"
+              "title": "roadmap 的大纲"
             }
           }
         ]
@@ -183,13 +183,16 @@
       "bases:新建数据库": false
     }
   },
-  "active": "19def7c3c6d7da80",
+  "active": "c9a03541d1d44aae",
   "lastOpenFiles": [
+    "docs/knowledge/docker-networking.md",
+    "docs/knowledge/n8n-best-practices.md",
+    "docs/knowledge/roadmap.md",
+    "README.md",
     "Start.bat",
     "新建文本文档.txt",
     "requirements.txt",
     "未命名.base",
-    "README.md",
     "docs/services/ollama-local.md",
     "docs/services/open-webui-manual.md",
     "docs/services/redis-manual.md",
@@ -198,7 +201,6 @@
     "docs/services/n8n-manual.md",
     "docs/services/minio-manual.md",
     "docs/services/chromadb-manual.md",
-    "docs/roadmap.md",
     "docs/operations-manual.md"
   ]
 }

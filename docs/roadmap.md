@@ -1,1 +1,0 @@
-# 🗺️ OpenCode Factory 演进路线 ## ✅ 已完成 - [x] BaseDeployer 基类重构 - [x] 统一网络自动化 - [x] PostgreSQL 自动建库 ## 📅 待办 (TODO) - [ ] 迁移旧知识库中关于 "Docker 网络优化" 的笔记 - [ ] 为 MinIO 增加自动创建 Bucket 功能 - [ ] 编写 Dify 部署脚本 (参考 BaseDeployer 模式) ## 🧠 知识沉淀 - 参考 [[knowledge/docker-networking]] 优化网络超时设置
