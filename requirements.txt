@@ -1,8 +1,12 @@
-# OpenCode Factory - Python Dependencies
-# 自动安装，用户无需手动干预
-
 # 环境变量加载
 python-dotenv>=1.0.0
-
 # Docker SDK (备用，用于更高级的 Docker 操作)
 docker>=6.1.0
+
+psycopg2-binary>=2.9.0
+
+redis>=5.0.0
+
+minio>=7.0.0
+
+
