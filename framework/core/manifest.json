@@ -1,0 +1,63 @@
+{
+  "version": "1.0",
+  "services": {
+    "postgres": {
+      "name": "PostgreSQL",
+      "category": "infrastructure",
+      "type": "database",
+      "dependencies": [],
+      "health_check": "docker exec opencode-postgres-global pg_isready -U postgres",
+      "description": "核心关系型数据库"
+    },
+    "redis": {
+      "name": "Redis",
+      "category": "infrastructure",
+      "type": "cache",
+      "dependencies": [],
+      "health_check": "docker exec opencode-redis redis-cli ping",
+      "description": "高速缓存与消息队列"
+    },
+    "chromadb": {
+      "name": "ChromaDB",
+      "category": "infrastructure",
+      "type": "vector_db",
+      "dependencies": [],
+      "health_check": "curl -f http://localhost:8000/api/v1",
+      "description": "AI 向量数据库"
+    },
+    "minio": {
+      "name": "MinIO",
+      "category": "infrastructure",
+      "type": "object_storage",
+      "dependencies": [],
+      "health_check": "curl -f http://localhost:9000/minio/health/live",
+      "description": "对象存储"
+    },
+    "nginx-proxy-manager": {
+      "name": "Nginx Proxy Manager",
+      "category": "gateway",
+      "type": "gateway",
+      "dependencies": [],
+      "health_check": "curl -f http://localhost:81",
+      "description": "统一网关"
+    },
+    "n8n": {
+      "name": "n8n",
+      "category": "application",
+      "type": "application",
+      "dependencies": ["postgres"],
+      "optional_dependencies": ["chromadb", "minio", "redis"],
+      "health_check": "curl -f http://localhost:5678/healthz",
+      "description": "工作流自动化平台"
+    },
+    "open-webui": {
+      "name": "Open WebUI",
+      "category": "application",
+      "type": "application",
+      "dependencies": [],
+      "external_dependencies": ["ollama-local"],
+      "health_check": "curl -f http://localhost:3000",
+      "description": "本地 AI 交互界面"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+
+.env
+__pycache__/
+*.pyc
+.docker/
+.DS_Store
+node_modules/
+venv/
+*.log

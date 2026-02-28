@@ -1,0 +1,52 @@
+# --- 🔒 敏感信息 (绝对不要上传) ---
+config/global.env
+config/state.json
+*.pem
+*.key
+.env
+
+# --- 💾 数据卷 (不要上传几个 GB 的 Docker 数据) ---
+DockerData/
+data/
+volumes/
+
+# --- 🐍 Python 缓存与虚拟环境 ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# --- 📝 日志与临时文件 ---
+*.log
+logs/
+tmp/
+temp/
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# --- 🤖 IDE 配置 (可选，建议忽略特定用户配置) ---
+.vscode/settings.json
+.idea/workspace.xml
+.idea/tasks.xml

@@ -1,0 +1,13 @@
+{
+    "services": {
+        "redis": {
+            "name": "redis",
+            "image_version": "redis:7.2-alpine",
+            "port": "6379",
+            "volume_path": "D:\\DockerData\\redis-data",
+            "container_name": "opencode-redis",
+            "last_updated": "2026-02-28T12:50:28.529222",
+            "status": "running"
+        }
+    }
+}
