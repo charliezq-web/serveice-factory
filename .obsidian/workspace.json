@@ -183,8 +183,11 @@
       "bases:新建数据库": false
     }
   },
-  "active": "c9a03541d1d44aae",
+  "active": "19def7c3c6d7da80",
   "lastOpenFiles": [
+    "Start.bat",
+    "新建文本文档.txt",
+    "requirements.txt",
     "未命名.base",
     "README.md",
     "docs/services/ollama-local.md",
