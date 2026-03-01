@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "docs/knowledge/proxy-principles.md",
+                "file": "docs/README.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "proxy-principles"
+              "title": "README"
             }
           }
         ],
@@ -200,6 +200,10 @@
   },
   "active": "e680f0c295783038",
   "lastOpenFiles": [
+    "csops",
+    "docs/knowledge/proxy-principles.md",
+    "docs/README.md",
+    "docs/新建文本文档.txt",
     "docs/sops/open-webui-manual.md",
     "scripts/opencode-factory.lnk",
     "docs/knowledge/vultr-secure-access-sop.md",
