@@ -34,9 +34,23 @@
               "icon": "lucide-file",
               "title": "README"
             }
+          },
+          {
+            "id": "c6117619a050613f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "docs/README.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "README"
+            }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -198,11 +212,18 @@
       "bases:新建数据库": false
     }
   },
-  "active": "e680f0c295783038",
+  "active": "c6117619a050613f",
   "lastOpenFiles": [
-    "csops",
-    "docs/knowledge/proxy-principles.md",
+    "decisions.md",
     "docs/README.md",
+    "docs/knowledge/markdown-copy-paste-sop.md",
+    "docs/decisions 2.md",
+    "docs/decisions.md",
+    "docs/decisions 1.md",
+    "docs/sops/network-setup-sop.md",
+    "csops/network-setup-generic-sop.md",
+    "docs/knowledge/proxy-principles.md",
+    "csops",
     "docs/新建文本文档.txt",
     "docs/sops/open-webui-manual.md",
     "scripts/opencode-factory.lnk",
